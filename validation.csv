@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Valid transition open to pending,Status updated successfully,Status updated to pending,Pass,Screenshot of updated status
+T02,Invalid transition closed to open,Transition blocked with error,Error shown: Invalid transition,Pass,Screenshot of error message
+T03,Unauthorized access by viewer,Access denied,Error shown: Viewer cannot update status,Pass,Screenshot of access denied message
+T04,Missing application_id,Validation error shown,Error shown: application_id is required,Pass,Screenshot of validation error
+T05,Invalid status value,Invalid status rejected,Error shown: Invalid status,Pass,Screenshot of validation error
